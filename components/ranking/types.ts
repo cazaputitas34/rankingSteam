@@ -5,6 +5,7 @@ export interface Purchase {
   game_image: string | null;
   game_appid: number | null;
   price: number;
+  created_at?: string;
 }
 
 export interface Trophy {

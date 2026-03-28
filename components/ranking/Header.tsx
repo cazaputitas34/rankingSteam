@@ -45,7 +45,7 @@ export function Header({
       {/* Título medieval — verdaderamente centrado */}
       <div className="text-center py-1">
         <h1 className="text-3xl sm:text-4xl font-black text-white tracking-tight leading-tight">
-          Familia Mentirosos y Ratas Unidos
+          Familia Los Autistas 😎
         </h1>
         <div className="flex items-center justify-center gap-1.5 text-white/40 text-sm mt-1 font-medium">
           <CalendarDays className="h-3 w-3 shrink-0" />

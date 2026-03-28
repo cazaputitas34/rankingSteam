@@ -119,6 +119,7 @@ export function ParticipantCard({
             src={participant.avatar_url}
             alt={participant.name}
             className={`rounded-full object-cover border-2 border-white/20 ${avatarSize}`}
+            onError={(e) => { e.currentTarget.style.display = "none"; }}
           />
         ) : (
           <div
